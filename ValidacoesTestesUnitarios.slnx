@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ValidacoesTestesUnitarios.Tests/ValidacoesTestesUnitarios.Tests.csproj" />
+  <Project Path="ValidacoesTestesUnitarios/ValidacoesTestesUnitarios.csproj" />
+</Solution>
